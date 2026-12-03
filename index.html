@@ -3,84 +3,88 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
     <title>Nguyen Hong Viet</title>
     <style>
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #f4f6f8;
-            color: #333;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            min-height: 100vh;
-            margin: 0;
+        :root {
+            --fg: #1f2328;
+            --muted: #59636e;
+            --line: #d1d9e0;
+            --link: #0969da;
+            --bg: #ffffff;
         }
 
-        .container {
-            background: white;
-            padding: 2rem;
-            border-radius: 15px;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
-            max-width: 500px;
-            width: 90%;
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --fg: #e6edf3;
+                --muted: #9198a1;
+                --line: #3d444d;
+                --link: #4493f8;
+                --bg: #0d1117;
+            }
+        }
+
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--fg);
+            font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        }
+
+        main {
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 48px 20px;
         }
 
         h1 {
-            margin-top: 0;
-            font-size: 1.6rem;
+            margin: 0 0 24px;
+            font-size: 1.5rem;
+            font-weight: 600;
         }
 
         ul {
             list-style: none;
-            padding: 0;
             margin: 0;
+            padding: 0;
+            border-top: 1px solid var(--line);
         }
 
-        li a {
-            display: block;
-            padding: 1rem 1.2rem;
-            margin-bottom: 0.75rem;
-            border: 1px solid #e0e0e0;
-            border-radius: 10px;
+        li {
+            padding: 14px 0;
+            border-bottom: 1px solid var(--line);
+        }
+
+        a {
+            color: var(--link);
+            font-weight: 600;
             text-decoration: none;
-            color: inherit;
-            transition: border-color 0.2s, box-shadow 0.2s;
         }
 
-        li a:hover {
-            border-color: #d32f2f;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+        a:hover {
+            text-decoration: underline;
         }
 
-        li a strong {
-            display: block;
-            color: #d32f2f;
-            margin-bottom: 0.25rem;
-        }
-
-        li a span {
+        p {
+            margin: 4px 0 0;
+            color: var(--muted);
             font-size: 0.9rem;
-            color: #777;
         }
     </style>
 </head>
 <body>
-    <div class="container">
+    <main>
         <h1>Nguyen Hong Viet</h1>
         <ul>
             <li>
-                <a href="lottery.html">
-                    <strong>Xổ Số May Mắn</strong>
-                    <span>Quay số ngẫu nhiên Vietlott Mega 6/45 và Power 6/55</span>
-                </a>
+                <a href="lottery.html">Xổ Số May Mắn</a>
+                <p>Quay số ngẫu nhiên Vietlott Mega 6/45 và Power 6/55</p>
             </li>
             <li>
-                <a href="pe-guideline/">
-                    <strong>Hướng dẫn AHA/ACC 2026 về thuyên tắc phổi cấp</strong>
-                    <span>Bản dịch tiếng Việt: đánh giá và xử trí thuyên tắc phổi cấp ở người trưởng thành</span>
-                </a>
+                <a href="pe-guideline/">Hướng dẫn AHA/ACC 2026 về thuyên tắc phổi cấp</a>
+                <p>Bản dịch tiếng Việt: đánh giá và xử trí thuyên tắc phổi cấp ở người trưởng thành</p>
             </li>
         </ul>
-    </div>
+    </main>
 </body>
 </html>
